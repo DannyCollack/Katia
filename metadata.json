@@ -1,0 +1,6 @@
+{
+  "name": "Katia",
+  "description": "Asistente personal inteligente y seguro para gestión de tareas, notas cifradas, planificación de viajes, optimización de rutas y listas de compras de supermercado.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

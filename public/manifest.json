@@ -1,0 +1,18 @@
+{
+  "name": "Katia - Asistente Personal Inteligente",
+  "short_name": "Katia",
+  "description": "Tu asistente cognitivo para viajes, compras localizadas y memoria segura cifrada E2EE.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#5d4dbc",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
